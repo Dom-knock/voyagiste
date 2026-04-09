@@ -1,0 +1,7 @@
+.message-erreur {
+  display: block;        /* force le passage à la ligne */
+  color: red;            /* texte rouge */
+  font-size: 14px;
+  margin-top: 5px;       /* espace avec le champ */
+  min-height: 18px;      /* garde de la place même vide */
+}
